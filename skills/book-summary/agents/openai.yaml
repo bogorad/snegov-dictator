@@ -1,0 +1,4 @@
+interface:
+  display_name: "Book Summary"
+  short_description: "Verify book summaries and linked knowledge catalogs"
+  default_prompt: "Use $book-summary to summarize this book chapter by chapter, maintain a source-linked catalog, and verify the requested deliverable."

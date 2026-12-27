@@ -90,6 +90,9 @@ h1 { max-width: 21ch; margin: 0; font: 400 clamp(2.1rem, 3.3vw, 3.1rem)/1.16 var
 .reading-content { font: 400 1.13rem/1.85 var(--serif); overflow-wrap: break-word; }
 .reading-content > :first-child { margin-top: 0; }
 .reading-content p { margin: 0 0 1.3em; }
+.reading-content figure { margin: 0 0 2.25rem; }
+.reading-content img { display: block; width: 100%; height: auto; border: 1px solid var(--surface1); border-radius: .35rem; box-shadow: 0 1rem 2.5rem color-mix(in srgb, var(--crust) 18%, transparent); }
+.reading-content figcaption { margin-top: .55rem; color: var(--subtext0); font: .72rem/1.5 var(--sans); text-align: center; }
 .reading-content h2, .reading-content h3, .reading-content h4 { line-height: 1.3; font-weight: 500; letter-spacing: -.02em; scroll-margin-top: 2rem; }
 .reading-content h2 { margin: 2.5rem 0 1.1rem; font-size: 1.75rem; }
 .reading-content h3 { margin: 2rem 0 .9rem; font-size: 1.4rem; }

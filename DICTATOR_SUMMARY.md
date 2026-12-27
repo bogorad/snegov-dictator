@@ -1,5 +1,7 @@
 # Dictator — Complete Chapter-by-Chapter Summary
 
+[![The Latanian Theater map](web/assets/latanian-theater-map-preview.webp)](web/assets/latanian-theater-map.webp)
+
 ## Introduction
 
 Sergei Snegov's *Dictator* is a political science-fiction novel about the effort to end war through power, persuasion, terror, and mercy. This English account follows the Russian EPUB supplied in this repository: six parts and all 73 chapters, in their original order. The [source map](docs/knowledge/source-map.md) identifies their boundaries, including chapters that share an HTML file or continue into another. **Full spoilers follow, including the final revelations and the ending.**

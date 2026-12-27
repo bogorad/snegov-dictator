@@ -381,6 +381,9 @@ func (b *builder) rewriteLink(p *page, target string) (string, bool) {
 	} else if strings.HasPrefix(source, "tmp/chapter-text/") {
 		output = "evidence/chapter-text/" + strings.TrimPrefix(source, "tmp/chapter-text/")
 		raw = true
+	} else if strings.HasPrefix(source, "web/assets/") {
+		output = "assets/" + strings.TrimPrefix(source, "web/assets/")
+		raw = true
 	} else if source == "docs/knowledge/source-map.json" || source == "docs/knowledge/source-coverage.tsv" {
 		output = "evidence/" + path.Base(source)
 		raw = true
