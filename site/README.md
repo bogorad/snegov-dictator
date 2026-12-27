@@ -14,9 +14,9 @@ From the repository root, with Go and Pandoc installed:
     go run scripts/build-site.go -check
 
 The builder reads DICTATOR_SUMMARY.md, docs/knowledge/*.md, the six part ledgers,
-docs/knowledge/source-map.json, web/template.html, and web/assets/. It copies
-the public Russian EPUB source from src/, the named paragraph caches from
-tmp/chapter-text/, and source-map JSON and TSV evidence. It never copies the
+docs/knowledge/source-map.json, web/template.html, and web/assets/. The SRC is not
+included because of copyright assholes. Source-map JSON and TSV evidence remain
+available. It never copies the
 repository metadata or operational records. The canonical Markdown and source
 files remain unchanged. A reader-facing reference landing replaces the catalog
 maintenance instructions only in this generated website.
@@ -53,5 +53,5 @@ Opening index.html directly also supports normal reading and navigation;
 HTMX enhancement needs HTTP. This build does not publish or deploy the site.
 
 The local HTMX license is in assets/HTMX-LICENSE.txt. Its version record remains
-in the repository at web/assets/HTMX-VERSION.txt. Original book source files are bundled unchanged in
-source/; paragraph caches and machine-readable source evidence are in evidence/.
+in the repository at web/assets/HTMX-VERSION.txt. Original book source files are
+omitted. Machine-readable source-map evidence remains in evidence/.

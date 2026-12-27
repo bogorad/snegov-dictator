@@ -32,8 +32,8 @@ and a final readback after assembly. It treats uncertainty as part of the result
 
 ### Reading *Dictator*
 
-The source in src/ is the Russian EPUB edition of Sergei Snegov’s *Dictator*.
-The project derived a source map with 73 chapters across six parts. The complete
+The SRC is not included because of copyright assholes.
+The project retains a source map with 73 chapters across six parts. The complete
 English reading companion is DICTATOR_SUMMARY.md.
 
 The summary follows the novel from Andrei Semipalov’s first meeting with Alexei
@@ -77,7 +77,7 @@ The project grew from close reading into a complete reading companion.
   summaries.
 - docs/knowledge/ contains the linked catalog, source map, chapter reviews,
   characters, places, timeline, world rules, and continuity register.
-- src/ preserves the source EPUB files.
+- The SRC is not included because of copyright assholes.
 - scripts/ contains source extraction, summary assembly, site generation, EPUB
   generation, and verification tools.
 - site/ contains the generated static reading companion and offline book files.
@@ -122,8 +122,8 @@ Markdown sources and the catalog.
 
 ## Verification and limits
 
-The source EPUB remains unchanged. The final companion preserves the source order,
-chapter identities, links, catalog references, and documented uncertainty. The
+The omitted source EPUB is unchanged outside this repository. The final companion
+preserves the source order, chapter identities, links, catalog references, and documented uncertainty. The
 continuity register contains unresolved questions where the novel leaves the reader
 without enough evidence for a firm conclusion.
 

@@ -2,7 +2,7 @@
 type: Source Map
 title: The Dictator EPUB source map
 description: Machine-generated chapter boundaries and source coverage for the Russian EPUB.
-resource: ../../src/content.opf
+resource: omitted
 tags: [source-map, epub, dictator]
 timestamp: 2026-11-13
 ---

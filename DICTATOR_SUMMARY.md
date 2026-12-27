@@ -24,7 +24,7 @@ Use the chapter summaries for the sequence of events and the [knowledge catalog]
 <a id="p1-c01"></a>
 ### Part 1, Chapter 1 — The Thursday Warning
 
-Source: [P1-C01 source map](docs/knowledge/source-map.md#p1-c01) ([source text](src/text/part0002.html)).
+Source: [P1-C01 source map](docs/knowledge/source-map.md#p1-c01).
 
 Andrei Semipalov first meets [Alexei Gamov](docs/knowledge/characters.md#alexei-gamov) at Gottlieb Bar's weekly Thursday gathering. Gamov bursts into the room with an ordinary, compact appearance and the manner of an enraged bull. His abrupt shifts between anger, warmth, mockery, and gravity are already a deliberate rhetorical weapon. Bar, the literary cynic and chief engineer who hosts the meetings, answers Gamov's question about whether he likes something with a flat “no,” while Gamov insists that the latest news means war will begin the next day. The quarrel reveals the political crisis: Arthur Marutzian has promised Patina support in its old dispute with Lamaria over three border villages. Gamov calls the promise reckless and predicts a world war; the others dismiss him because no visible mobilization or material preparation exists.
 
@@ -37,7 +37,7 @@ Semipalov returns home after midnight to find his estranged wife [Elena](docs/kn
 <a id="p1-c02"></a>
 ### Part 1, Chapter 2 — The War Turns
 
-Source: [P1-C02 source map](docs/knowledge/source-map.md#p1-c02) ([source text and chapter anchor](src/text/part0002.html#1T18G-e57e33ea454c44b1aa8a6263a5c5ad60)).
+Source: [P1-C02 source map](docs/knowledge/source-map.md#p1-c02).
 
 The war initially appears to vindicate the alliance. Patina defeats Lamaria, captures Lama, and crosses into Roder, Cortezia's principal ally. Roder has disarmed for three decades but still fights with discipline. Latania's army waits on the border while rapidly formed volunteer divisions enter Patina, and Marutzian delays the order to invade Roder. Cortezia's president [Amin Amentola](docs/knowledge/characters.md#amin-amentola) sends numbered regular units and weapons through Roder's ports. The contrast with Latania's encouraging names for volunteer formations exposes the political language that [Gamov](docs/knowledge/characters.md#alexei-gamov) had warned would disguise violence.
 
@@ -52,7 +52,7 @@ Continuity: [C002](docs/knowledge/continuity.md#c002) is partly resolved: the fi
 <a id="p1-c03"></a>
 ### Part 1, Chapter 3 — The Barta Position
 
-Source: [P1-C03 source map](docs/knowledge/source-map.md#p1-c03) ([source text](src/text/part0003.html)).
+Source: [P1-C03 source map](docs/knowledge/source-map.md#p1-c03).
 
 By the third month of Semipalov's service in the [Steel Ram division](docs/knowledge/places.md#steel-ram-division), the army has retreated for two months. The division now holds two wooded hills above the Barta River, which separates Latanian forces from Roder. Semipalov supervises the main electro-barrier and hides its condensed-water energy stores away from the guns. He remembers the Golden Wings division's energy depot exploding a month earlier: water became fire, smoke, and lightning, the unit fled, and Roder's guards reached the exposed line. General [Leonid Prishchepa](docs/knowledge/characters.md#leonid-prishchepa) kept the front continuous through prepared positions. He also rejected Commander-in-Chief Komlin's order to withdraw, choosing to resist and then move only to the next position. A recent resonance strike has left him shaking and chilled, but he refuses hospital evacuation and continues to command.
 
@@ -65,7 +65,7 @@ The operators reveal a darker political layer. [Albert Peano](docs/knowledge/cha
 <a id="p1-c04"></a>
 ### Part 1, Chapter 4 — The Captive and the Money Convoy
 
-Source: [P1-C04 source map](docs/knowledge/source-map.md#p1-c04) ([source text](src/text/part0004.html)).
+Source: [P1-C04 source map](docs/knowledge/source-map.md#p1-c04).
 
 Reconnaissance confirms that Roder's troops are replacing Patina's departing units on Steel Ram's flanks. Patina's fourth corps remains behind the division. [Leonid Prishchepa](docs/knowledge/characters.md#leonid-prishchepa) is too ill to direct operations for long, so Gamov issues orders without seeking his approval. The enemy's silence gives the division a short rest while its encirclement forms.
 
@@ -80,7 +80,7 @@ Shtok asks to be shot because he has betrayed his oath. Gamov refuses: he expect
 <a id="p1-c05"></a>
 ### Part 1, Chapter 5 — Victory for Cash
 
-Source: [P1-C05 source map](docs/knowledge/source-map.md#p1-c05) ([source text](src/text/part0005.html)).
+Source: [P1-C05 source map](docs/knowledge/source-map.md#p1-c05).
 
 The sabotage detachment crosses the Barta at night in inflatable suits, leaving its crossing equipment concealed on the bank. [Pavel's](docs/knowledge/characters.md#pavel-prishchepa) secret Small Field Videoscope tracks Parp's slow-moving regiment and lets the raiders adjust their route. Meanwhile, Golden Wings is under attack. Its commander, [Filipp Korkin](docs/knowledge/characters.md#filipp-korkin), still promises to hold, but Leonid distrusts his habitual optimism. Marshal [Anton Komlin](docs/knowledge/characters.md#anton-komlin) orders Steel Ram to remain on the Barta, limiting its ability to help.
 
@@ -95,7 +95,7 @@ Back at headquarters late that evening, Leonid neither approves nor reverses the
 <a id="p1-c06"></a>
 ### Part 1, Chapter 6 — The Price of Courage
 
-Source: [P1-C06 source map](docs/knowledge/source-map.md#p1-c06) ([source text](src/text/part0006.html)).
+Source: [P1-C06 source map](docs/knowledge/source-map.md#p1-c06).
 
 By morning, Golden Wings has surrendered. Gamov expects Roder to remove the prisoners before attacking Steel Ram from north and south, with Patina's fourth corps potentially joining from the east. The fortified western front across the Barta is, paradoxically, the least likely direction of attack.
 
@@ -110,7 +110,7 @@ Semipalov also withdraws his objections to continued rewards: canceling Gamov's 
 <a id="p1-c07"></a>
 ### Part 1, Chapter 7 — A Division Freed, a Corps Created
 
-Source: [P1-C07 source map](docs/knowledge/source-map.md#p1-c07) ([source text](src/text/part0007.html)).
+Source: [P1-C07 source map](docs/knowledge/source-map.md#p1-c07).
 
 [Leonid Prishchepa](docs/knowledge/characters.md#leonid-prishchepa) refuses to sign a permanent reward scheme, although he tolerated the first distribution. Gamov signs it himself. The soldiers study the tariff, imagine homes and support for their families, and volunteer to protect the cash. The narrator says these volunteers may include men from the earlier mob. Their eagerness for action rises. Leonid circulates a false rumor that an army is coming to help; Gamov later tells the troops their real task is to rescue Golden Wings. Their anger at abandonment turns toward the marshal and ministers.
 
@@ -127,7 +127,7 @@ Two enemy corps are now converging. Gamov plans one day to organize, then an att
 <a id="p1-c08"></a>
 ### Part 1, Chapter 8 — Reconciliation and an Execution
 
-Source: [P1-C08 source map](docs/knowledge/source-map.md#p1-c08) ([source text](src/text/part0008.html)).
+Source: [P1-C08 source map](docs/knowledge/source-map.md#p1-c08).
 
 The next distribution of rewards leaves one money vehicle two-thirds empty. After a formal corps review, soldiers push [Serbin](docs/knowledge/characters.md#semyon-serbin) forward with the money he has now earned for two resonators, an officer, and a wound. Gamov embraces him; Serbin drops the notes and sobs, while the troops erupt in approval. Semipalov sees a remarkable bond form between commander and soldiers. He cannot explain why the same crowd that enjoyed Serbin's humiliation now celebrates his restoration. He wonders whether the reconciliation also absolves their own betrayal. The retrospective narrator warns that Serbin too gains a future power whose sinister consequences no one yet understands.
 
@@ -142,7 +142,7 @@ Gamov immediately prepares a defensive public account. He portrays Mordasov as a
 <a id="p1-c09"></a>
 ### Part 1, Chapter 9 — The Offer of Power
 
-Source: [P1-C09 source map](docs/knowledge/source-map.md#p1-c09) ([source text](src/text/part0009.html)).
+Source: [P1-C09 source map](docs/knowledge/source-map.md#p1-c09).
 
 After a week of almost continuous fighting, the corps breaks through to friendly forces. Rewards empty both cash vehicles. Headquarters orders the troops to [Zabon](docs/knowledge/places.md#zabon) for replenishment and reorganization. Before departure, a delegation including Serbin, Sergeant Serov, and [Grigory Varella](docs/knowledge/characters.md#varella) promises to protect the commanders and resist disarmament or confiscation. Gamov warns against mutiny, then learns that Pavel, Peano, and Gonzalez have secretly organized the soldiers. Varella is Pavel's man. Peano argues that the government may disguise destruction of the corps as routine reorganization. Semipalov and Gamov had not been told of this preparation.
 
@@ -159,7 +159,7 @@ Gamov does not deliver a formal answer. Semipalov and the others begin practical
 <a id="p1-c10"></a>
 ### Part 1, Chapter 10 — The Seizure of Power
 
-Source: [P1-C10 source map](docs/knowledge/source-map.md#p1-c10) ([source text](src/text/part0010.html)).
+Source: [P1-C10 source map](docs/knowledge/source-map.md#p1-c10).
 
 The officers travel from Zabon to [Adan](docs/knowledge/places.md#adan), officially to report to the government and actually to seize power. Semipalov has planned the operation; Pavel coordinates agents in the capital through his secret communications system. The city is visibly diminished: most shops are shut, queues stand outside the rest, and the absence of evacuated children makes the streets unnaturally quiet. Soldiers in civilian clothes are already in position. Woodworth meets the party at the government building and checks that the plan is proceeding.
 
@@ -470,7 +470,7 @@ They enclose him in a leather sack, fasten the straps, and adjust the noose. In 
 <a id="p4-c01"></a>
 ### Part 4, Chapter 1 — A secret return to life
 
-[Source](src/text/part0032.html#UGI06-e57e33ea454c44b1aa8a6263a5c5ad60) · [Chapter map](docs/knowledge/source-map.md#p4-c01)
+[Chapter map](docs/knowledge/source-map.md#p4-c01)
 
 [Andrei Semipalov](docs/knowledge/characters.md#andrei-semipalov) wakes from a terrifying state in which his whole body seems to break apart through vibration. Pavel Prishchepa and Nikolai Pustovoyt have watched over him for two days. His execution was a deception, but the apparatus could still have harmed him, and his recovery took longer than expected. Pavel reports that half of Floria has fallen and that local rebels fired on the retreating Latanian troops. Amentola is drawing Latania’s former allies toward his own conference. Yet this military and diplomatic danger also serves the hidden plan: Semipalov’s apparent death has strengthened the enemy’s confidence in its strategy.
 
@@ -483,7 +483,7 @@ Alone, Semipalov thinks about the unfinished [waterplane program](docs/knowledge
 <a id="p4-c02"></a>
 ### Part 4, Chapter 2 — A window onto nuclear destruction
 
-[Source](src/text/part0033.html) · [Chapter map](docs/knowledge/source-map.md#p4-c02)
+[Chapter map](docs/knowledge/source-map.md#p4-c02)
 
 The visitors identify themselves as [Berthold Shvurts, a nuclear physicist, and Berthold Kozyura, a chronophysicist](docs/knowledge/parts/part-4-ledger.md#p4-c02). Marshal Komlin founded their laboratory; Pavel now funds it. Shvurts explains that their world normally draws energy from molecular changes. Energy-water stores power by compressing water’s molecular structure, then releases it when that structure returns to normal. Nuclear processes offer far greater power. His excited account of the possible destruction of Adan and even the planet appalls Semipalov, who first thinks the two men are mad.
 
@@ -498,7 +498,7 @@ The scientists answer that nuclear energy also has peaceful uses, just as energy
 <a id="p4-c03"></a>
 ### Part 4, Chapter 3 — Doubt, complicity, and a delayed return
 
-[Source](src/text/part0034.html) · [Chapter map](docs/knowledge/source-map.md#p4-c03)
+[Chapter map](docs/knowledge/source-map.md#p4-c03)
 
 The nuclear victims haunt Semipalov. He first tells himself that his own war is different: soldiers fight soldiers, and no black sun consumes children. He then recalls [Konduk, Gonzalez’s terror, and weather attacks that starve civilians](docs/knowledge/parts/part-4-ledger.md#p4-c03). He can find no clear boundary between acceptable killing and criminal slaughter. Varella reminds him that Gamov also condemned the killing of children after Sorbas. Soldiers still call Gamov “the colonel,” despite his supreme office; their loyalty rests on the commander they first knew.
 
@@ -511,7 +511,7 @@ Semipalov decides to remain hidden until Amentola speaks. Pavel explains that he
 <a id="p4-c04"></a>
 ### Part 4, Chapter 4 — The hidden air army
 
-[Source](src/text/part0034.html#10DJ5R-e57e33ea454c44b1aa8a6263a5c5ad60) · [Chapter map](docs/knowledge/source-map.md#p4-c04)
+[Chapter map](docs/knowledge/source-map.md#p4-c04)
 
 Semipalov watches the conference in [Fermor, Klur’s capital](docs/knowledge/parts/part-4-ledger.md#p4-c04). Its public face is an extravagant performance centered on Amentola; any practical negotiations remain off screen. After the president’s advertised speech, Semipalov orders a waterplane for the next morning and returns to the palace. The governing Core, ministers, and newspaper editors greet him. Most have only now learned that he survived. Peano admits that Pavel warned him about the deception, but the execution looked so real that he doubted it at the last moment. Semipalov remembers having the same fear.
 
@@ -524,7 +524,7 @@ The plan combines a main attack behind Vaksel with a separate blow at the confer
 <a id="p4-c05"></a>
 ### Part 4, Chapter 5 — A storm opens the prison camps
 
-[Source](src/text/part0035.html) · [Chapter map](docs/knowledge/source-map.md#p4-c05)
+[Chapter map](docs/knowledge/source-map.md#p4-c05)
 
 [Shtupa’s weather offensive](docs/knowledge/parts/part-4-ledger.md#p4-c05) begins without the old restrictions on energy-water. Mobile generators move close to the fighting, rear stations intensify their work, and a vast cloud mass rolls west. Marshal Ferdinand Vaksel initially refuses to believe reports of clouds ten leagues thick. He assumes Gamov has spent his last reserves on a short display for the Fermor conference. When counter-cyclones fail, Vaksel conserves his remaining energy and orders troops, civilians, vehicles, and aircraft to stay under cover until the storm passes.
 
@@ -539,7 +539,7 @@ Semipalov insists that Pavel turn to the [prisoner camps, the operation’s main
 <a id="p4-c06"></a>
 ### Part 4, Chapter 6 — Terror, mercy, and public resurrection
 
-[Source](src/text/part0036.html) · [Chapter map](docs/knowledge/source-map.md#p4-c06)
+[Chapter map](docs/knowledge/source-map.md#p4-c06)
 
 The next day confirms an immense success with small losses, but [Amentola has escaped](docs/knowledge/parts/part-4-ledger.md#p4-c06). He left Fermor before the Latanian aircraft crossed the frontier. Other important guests also avoided capture. Peano flies the captured leaders, observers, and journalists out; he does not intend to hold Klur against approaching reinforcements. Within a week, Latanian forces leave. Gamov forbids damage even to its fortifications, a restraint Semipalov and Peano do not yet understand.
 
@@ -556,7 +556,7 @@ On air, Gamov explains that Bernoulli was a genuine enemy, abducted and falsely 
 <a id="p4-c07"></a>
 ### Part 4, Chapter 7 — Six strongholds close around the enemy
 
-[Source](src/text/part0037.html) · [Chapter map](docs/knowledge/source-map.md#p4-c07)
+[Chapter map](docs/knowledge/source-map.md#p4-c07)
 
 The enemy recovers faster than expected under [Mart Tronshke, a Roder corps general](docs/knowledge/parts/part-4-ledger.md#p4-c07). He recognizes that the liberated prisoners are becoming a new army and turns his main forces against them, leaving a defensive front in Latania. Unlike Vaksel, he takes the threat seriously from the start. Peano openly condemns the failures of intelligence and command, including his own. Evacuating the prisoners would save them but abandon the whole strategy. Instead, he concentrates them in six towns, orders all-round defenses, and uses Latania’s air superiority to deliver troops, weapons, food, and portable weather generators.
 
@@ -573,7 +573,7 @@ Capitulation follows unevenly. Some commanders fight for another two weeks. Less
 <a id="p4-c08"></a>
 ### Part 4, Chapter 8 — The person beneath the mask
 
-[Source](src/text/part0038.html) · [Chapter map](docs/knowledge/source-map.md#p4-c08)
+[Chapter map](docs/knowledge/source-map.md#p4-c08)
 
 An unusually calm autumn follows the fighting. Both sides stop artificial storms while they rebuild energy-water reserves. The narrator describes nature itself as exhausted: even natural storms disappear. The quiet comes too late to save the harvests, but civilians can go outside again. [Freed Latanian prisoners return home](docs/knowledge/parts/part-4-ledger.md#p4-c08) with special uniforms, one hundred gold lats each, and thirty days’ leave. Enemy prisoners travel toward prepared rear camps through hostile, silent crowds. Bar controls their transport; the Ministry of Mercy takes charge at the camps. Semipalov does not yet understand Gamov’s reason for this arrangement.
 
@@ -588,7 +588,7 @@ Elena asks him to return. He finally admits that he wants the same, but asks for
 <a id="p4-c09"></a>
 ### Part 4, Chapter 9 — Independence as punishment, agreement by force
 
-[Source](src/text/part0039.html) · [Chapter map](docs/knowledge/source-map.md#p4-c09)
+[Chapter map](docs/knowledge/source-map.md#p4-c09)
 
 The Core confronts unrest in [Floria](docs/knowledge/parts/part-4-ledger.md#p4-c09), whose wooded, marshy terrain threatens army communications. Pavel describes a talented but exclusive people whose prosperity depends on state subsidies. Gonzalez proposes deporting the entire population. Pustovoyt rejects punishment for a rebellion that has not occurred. Semipalov offers a different collective penalty: give Floria independence and neutrality, withdraw subsidies, and require trade at world prices. Since Latania and occupied Patina surround it, Latania would control its access to essential supplies. He expects poverty to force its return. Latanians would leave Floria, Florians elsewhere would return there, and compensation would cover abandoned property. Roads would bypass the territory. Gamov approves; Woodworth submits, and the government issues a manifesto.
 
@@ -605,7 +605,7 @@ Gamov imposes a [four-man governing Core](docs/knowledge/parts/part-4-ledger.md#
 <a id="p4-c10"></a>
 ### Part 4, Chapter 10 — Food pressure and a terrible reprisal
 
-[Source](src/text/part0040.html) · [Chapter map](docs/knowledge/source-map.md#p4-c10)
+[Chapter map](docs/knowledge/source-map.md#p4-c10)
 
 Patina accepts the new constitution with delight at the prospect of rival politicians being punished. Miloshevskaya begins to act above party divisions, as Gamov intended. He relies on the country’s respect for women and music to give her authority beyond ordinary factional leadership. The source’s street taunts contain a [reversal of the established party-leader labels](docs/knowledge/parts/part-4-ledger.md#p4-c10), but the governing arrangement remains clear.
 
@@ -622,7 +622,7 @@ To prevent interception, [Semipalov adds human hostages](docs/knowledge/parts/pa
 <a id="p4-c11"></a>
 ### Part 4, Chapter 11 — The execution flight and its unexpected welcome
 
-[Source](src/text/part0041.html) · [Chapter map](docs/knowledge/source-map.md#p4-c11)
+[Chapter map](docs/knowledge/source-map.md#p4-c11)
 
 Peano’s air fleet strikes the island bases before the enemy recovers from its celebrations. Landing troops capture the pilots and crews. Isiro repeatedly broadcasts the faces of about three hundred prisoners so the world will recognize those chosen for punishment. Gonzalez’s Black Court condemns the participants in the civilian raids and announces that the executions will occur over their home cities at specified times.
 
@@ -639,7 +639,7 @@ On the return journey, the ten prisoner aircraft land in Klur and release their 
 <a id="p4-c12"></a>
 ### Part 4, Chapter 12 — Gamov moves the war into public feeling
 
-[Source](src/text/part0042.html) · [Chapter map](docs/knowledge/source-map.md#p4-c12)
+[Chapter map](docs/knowledge/source-map.md#p4-c12)
 
 The expected turning point does not immediately come. Klur resumes military routines, Cortezia prepares new battles, and Latania’s former allies grow bold again. Woodworth warns that the earlier trick of diverting Amentola’s resources to these states has become dangerous: without Vaksel’s army to support, Cortezia can turn that network into a coordinated attack from several directions. Gamov admits Latania cannot defeat the whole world by force. He proposes instead to [“occupy” its enemies’ minds](docs/knowledge/parts/part-4-ledger.md#p4-c12), so their people will no longer consent to war.
 
@@ -654,7 +654,7 @@ Pavel reports that Cortezia has formed its prisoner Aid Administration with fund
 <a id="p4-c13"></a>
 ### Part 4, Chapter 13 — Private love and failed diplomacy
 
-[Source](src/text/part0043.html) · [Chapter map](docs/knowledge/source-map.md#p4-c13)
+[Chapter map](docs/knowledge/source-map.md#p4-c13)
 
 [Shirbai Shar’s private request](docs/knowledge/parts/part-4-ledger.md#p4-c13) concerns Anna Kursai. She has disappeared, believes Voityuk dead, and may be planning revenge. Shar asks Semipalov to show mercy if she is caught. Semipalov assumes they are lovers because Shar gave her a family jewel. Shar denies it: she rejected his advances, but he loves her more than diplomatic success or his king’s interests. He admits that this love led him to persuade Knurka IX to join the White Court, giving him free access to Latania so he could find and protect her.
 
@@ -671,7 +671,7 @@ Semipalov questions the haste. Gamov refuses small bargains: famous promoters of
 <a id="p4-c14"></a>
 ### Part 4, Chapter 14 — Mothers confronted with the war
 
-[Source](src/text/part0044.html) · [Chapter map](docs/knowledge/source-map.md#p4-c14)
+[Chapter map](docs/knowledge/source-map.md#p4-c14)
 
 The executions take place at dawn. Isiro announces them but withholds the unbearable images; he shows only other condemned figures being transported away. [Zhanna Garmish is dead](docs/knowledge/parts/part-4-ledger.md#p4-c14). Torkin leaves visibly aged. Days later, his wife, the singer Radon Torkin, shoots him for failing to save her daughter and threatens Amentola as the greater culprit. Zhanna’s fiancé, Richard Garmish, mourns her and honors her adoption of his surname. Public sympathy grows around Radon. She also discovers that her husband’s killing may qualify for the Terror company’s hundred-thousand-didan reward.
 
@@ -688,7 +688,7 @@ He rejects their claim of weakness and praises Radon’s violent revenge. Norma 
 <a id="p4-c15"></a>
 ### Part 4, Chapter 15 — Nordag’s thirst and a daughter’s defiance
 
-[Source](src/text/part0045.html) · [Chapter map](docs/knowledge/source-map.md#p4-c15)
+[Chapter map](docs/knowledge/source-map.md#p4-c15)
 
 Nordag prepares strong defenses against the kind of war Latania has already fought. Semipalov and Peano instead land troops away from cities and fortresses to seize roads, bridges, power lines, waterworks, and gas mains. [The blockade cuts supplies and movement](docs/knowledge/parts/part-4-ledger.md#p4-c15) without offering the enemy a conventional battle. Shtupa drives away rain clouds, while using energy-water for drinking would deprive Nordag’s weapons of power. Gamov threatens the cities with thirst but offers refuge to women and children.
 

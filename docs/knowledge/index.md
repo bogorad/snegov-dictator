@@ -2,7 +2,7 @@
 type: Knowledge Catalog
 title: Dictator knowledge catalog
 description: Source-linked narrative facts and continuity findings for Sergei Snegov's Dictator.
-resource: ../../src/content.opf
+resource: omitted
 tags: [dictator, fiction, narrative, catalog]
 timestamp: 2026-11-13
 ---
